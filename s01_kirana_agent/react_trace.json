@@ -1,0 +1,45 @@
+[
+  {
+    "step": 1,
+    "day": 11,
+    "item": "sugar",
+    "thought": "RF forecast predicts sugar will hit 0 stock on day 14, which is 3 days away (within lead_time + 1). I should reorder proactively today so stock arrives on day 13, one day before predicted stock-out.",
+    "action": "REORDER_PROACTIVE",
+    "observation": "Placed proactive order of 22 units of sugar (ETA day 13). Closing stock is 16 units.",
+    "order_qty": 22,
+    "closing_stock": 16,
+    "predicted_stockout_day": 14,
+    "spike_detected": false,
+    "stockout": false,
+    "autonomous": true
+  },
+  {
+    "step": 2,
+    "day": 12,
+    "item": "sugar",
+    "thought": "Sugar demand jumped to 18 units today (3x recent 7-day average of 6). Remaining stock dropped quickly even with tomorrow's delivery, so I must react immediately.",
+    "action": "REORDER_REACTIVE",
+    "observation": "Placed urgent reactive order of 25 units of sugar (ETA day 14) on the same day as the spike.",
+    "order_qty": 25,
+    "closing_stock": 2,
+    "predicted_stockout_day": 13,
+    "spike_detected": true,
+    "stockout": false,
+    "autonomous": true
+  },
+  {
+    "step": 3,
+    "day": 14,
+    "item": "sugar",
+    "thought": "Reactive order of 25 units arrived this morning and demand returned to normal levels. Stock is healthy and no further reorder is needed.",
+    "action": "HOLD",
+    "observation": "Opening stock recovered to 36 units, closing stock 30 units, zero stock-outs recorded.",
+    "order_qty": 0,
+    "closing_stock": 30,
+    "predicted_stockout_day": null,
+    "spike_detected": false,
+    "stockout": false,
+    "autonomous": true
+  }
+]
+
