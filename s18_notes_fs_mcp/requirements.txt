@@ -1,0 +1,5 @@
+mcp
+langgraph
+langchain-core
+langchain-google-genai
+langchain-mcp-adapters

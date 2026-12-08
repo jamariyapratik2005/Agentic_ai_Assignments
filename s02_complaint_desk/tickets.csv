@@ -1,0 +1,41 @@
+msg_id,flat_no,category,urgency,action,reason
+MSG001,A-103,lift_stuck,low,call_electrician,Electrical or lift issue (lift_stuck) requires an electrician.
+MSG002,B-201,noise,low,notify_secretary,Resident dispute (noise) should be handled by the society secretary.
+MSG003,A-101,lift_stuck,low,call_electrician,Electrical or lift issue (lift_stuck) requires an electrician.
+MSG004,A-404,lift_stuck,high,call_electrician,Electrical or lift issue (lift_stuck) requires an electrician.
+MSG005,C-102,garbage,low,create_ticket,General maintenance/housekeeping issue (garbage) logged as a ticket.
+MSG006,C-502,lift_stuck,low,call_electrician,Electrical or lift issue (lift_stuck) requires an electrician.
+MSG007,A-204,water_leak,low,call_plumber,Plumbing/water leakage issue requires a plumber.
+MSG008,C-501,garbage,low,create_ticket,General maintenance/housekeeping issue (garbage) logged as a ticket.
+MSG009,A-701,noise,low,notify_secretary,Resident dispute (noise) should be handled by the society secretary.
+MSG010,C-401,water_leak,high,call_plumber,Plumbing/water leakage issue requires a plumber.
+MSG011,C-202,water_leak,high,call_plumber,Plumbing/water leakage issue requires a plumber.
+MSG012,C-803,lift_stuck,low,call_electrician,Electrical or lift issue (lift_stuck) requires an electrician.
+MSG013,C-403,garbage,low,create_ticket,General maintenance/housekeeping issue (garbage) logged as a ticket.
+MSG014,B-402,parking_dispute,low,notify_secretary,Resident dispute (parking_dispute) should be handled by the society secretary.
+MSG015,C-403,water_leak,high,call_plumber,Plumbing/water leakage issue requires a plumber.
+MSG016,A-604,power_cut,medium,call_electrician,Electrical or lift issue (power_cut) requires an electrician.
+MSG017,B-602,garbage,low,create_ticket,General maintenance/housekeeping issue (garbage) logged as a ticket.
+MSG018,D-802,power_cut,high,call_electrician,Electrical or lift issue (power_cut) requires an electrician.
+MSG019,B-504,noise,low,notify_secretary,Resident dispute (noise) should be handled by the society secretary.
+MSG020,C-402,noise,low,notify_secretary,Resident dispute (noise) should be handled by the society secretary.
+MSG021,A-101,lift_stuck,low,call_electrician,Electrical or lift issue (lift_stuck) requires an electrician.
+MSG022,D-204,parking_dispute,high,notify_secretary,Resident dispute (parking_dispute) should be handled by the society secretary.
+MSG023,D-501,garbage,low,create_ticket,General maintenance/housekeeping issue (garbage) logged as a ticket.
+MSG024,C-601,power_cut,low,call_electrician,Electrical or lift issue (power_cut) requires an electrician.
+MSG025,B-801,garbage,low,create_ticket,General maintenance/housekeeping issue (garbage) logged as a ticket.
+MSG026,B-203,garbage,low,create_ticket,General maintenance/housekeeping issue (garbage) logged as a ticket.
+MSG027,B-303,lift_stuck,high,call_electrician,Electrical or lift issue (lift_stuck) requires an electrician.
+MSG028,A-604,water_leak,low,call_plumber,Plumbing/water leakage issue requires a plumber.
+MSG029,C-502,water_leak,high,call_plumber,Plumbing/water leakage issue requires a plumber.
+MSG030,A-204,water_leak,low,call_plumber,Plumbing/water leakage issue requires a plumber.
+MSG031,B-304,noise,medium,notify_secretary,Resident dispute (noise) should be handled by the society secretary.
+MSG032,C-702,noise,medium,notify_secretary,Resident dispute (noise) should be handled by the society secretary.
+MSG033,C-703,parking_dispute,high,notify_secretary,Resident dispute (parking_dispute) should be handled by the society secretary.
+MSG034,D-202,lift_stuck,high,call_electrician,Electrical or lift issue (lift_stuck) requires an electrician.
+MSG035,C-102,noise,medium,notify_secretary,Resident dispute (noise) should be handled by the society secretary.
+MSG036,A-201,lift_stuck,high,call_electrician,Electrical or lift issue (lift_stuck) requires an electrician.
+MSG037,A-601,noise,medium,notify_secretary,Resident dispute (noise) should be handled by the society secretary.
+MSG038,C-802,noise,medium,notify_secretary,Resident dispute (noise) should be handled by the society secretary.
+MSG039,D-404,parking_dispute,medium,notify_secretary,Resident dispute (parking_dispute) should be handled by the society secretary.
+MSG040,A-204,power_cut,low,call_electrician,Electrical or lift issue (power_cut) requires an electrician.

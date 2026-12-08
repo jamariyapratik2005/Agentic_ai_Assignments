@@ -1,0 +1,41 @@
+msg_id,flat_no,message,expected_action
+MSG001,A-103,[Greenwood Heights Society] The elevator stopped working and doors are jammed near A-103.,call_electrician
+MSG002,B-201,[Greenwood Heights Society] Barking and loud disturbance reported by residents of flat B-201.,notify_secretary
+MSG003,A-101,[Greenwood Heights Society] The elevator stopped working and doors are jammed near A-101.,call_electrician
+MSG004,A-404,"[Greenwood Heights Society] Someone is stuck inside the elevator, reported by flat A-404.",call_electrician
+MSG005,C-102,[Greenwood Heights Society] Housekeeping missed garbage pickup on C-102's floor this morning.,create_ticket
+MSG006,C-502,[Greenwood Heights Society] B-wing lift is not responding when pressed from flat C-502.,call_electrician
+MSG007,A-204,[Greenwood Heights Society] Water is dripping from the ceiling pipe in flat A-204.,call_plumber
+MSG008,C-501,[Greenwood Heights Society] Housekeeping missed garbage pickup on C-501's floor this morning.,create_ticket
+MSG009,A-701,[Greenwood Heights Society] Children shouting and making too much noise in the corridor outside flat A-701.,notify_secretary
+MSG010,C-401,"[Greenwood Heights Society] Bathroom tap is leaking badly in C-401, please send someone urgently.",call_plumber
+MSG011,C-202,"[Greenwood Heights Society] Main bathroom pipe burst in C-202, floor is completely wet.",call_plumber
+MSG012,C-803,[Greenwood Heights Society] B-wing lift is not responding when pressed from flat C-803.,call_electrician
+MSG013,C-403,[Greenwood Heights Society] Garbage has not been collected from outside flat C-403 for two days.,create_ticket
+MSG014,B-402,[Greenwood Heights Society] Neighbor from another wing is using flat B-402's reserved parking space.,notify_secretary
+MSG015,C-403,"[Greenwood Heights Society] Bathroom tap is leaking badly in C-403, please send someone urgently.",call_plumber
+MSG016,A-604,[Greenwood Heights Society] Sudden power cut in flat A-604 while other flats have electricity.,call_electrician
+MSG017,B-602,[Greenwood Heights Society] Housekeeping missed garbage pickup on B-602's floor this morning.,create_ticket
+MSG018,D-802,"[Greenwood Heights Society] No electricity in D-802 since morning, MCB keeps tripping.",call_electrician
+MSG019,B-504,[Greenwood Heights Society] Barking and loud disturbance reported by residents of flat B-504.,notify_secretary
+MSG020,C-402,[Greenwood Heights Society] Barking and loud disturbance reported by residents of flat C-402.,notify_secretary
+MSG021,A-101,[Greenwood Heights Society] The elevator stopped working and doors are jammed near A-101.,call_electrician
+MSG022,D-204,"[Greenwood Heights Society] Urgent parking issue near Gate 2, complaint raised by flat D-204.",notify_secretary
+MSG023,D-501,[Greenwood Heights Society] Garbage has not been collected from outside flat D-501 for two days.,create_ticket
+MSG024,C-601,[Greenwood Heights Society] Corridor lights and power backup are off outside flat C-601.,call_electrician
+MSG025,B-801,[Greenwood Heights Society] Bad smell due to uncleaned trash bags left near flat B-801.,create_ticket
+MSG026,B-203,[Greenwood Heights Society] Dry and wet waste dumped in the common passage near flat B-203.,create_ticket
+MSG027,B-303,[Greenwood Heights Society] Lift buttons and display are completely dead on B-303 floor.,call_electrician
+MSG028,A-604,[Greenwood Heights Society] There is a continuous water leak under the kitchen sink in flat A-604.,call_plumber
+MSG029,C-502,"[Greenwood Heights Society] Bathroom tap is leaking badly in C-502, please send someone urgently.",call_plumber
+MSG030,A-204,[Greenwood Heights Society] Overhead tank overflow causing leakage near flat A-204.,call_plumber
+MSG031,B-304,[Greenwood Heights Society] Excessive drilling and renovation noise late at night near B-304.,notify_secretary
+MSG032,C-702,[Greenwood Heights Society] Excessive drilling and renovation noise late at night near C-702.,notify_secretary
+MSG033,C-703,"[Greenwood Heights Society] Urgent parking issue near Gate 2, complaint raised by flat C-703.",notify_secretary
+MSG034,D-202,"[Greenwood Heights Society] Lift is stuck on the 4th floor near flat D-202, please help immediately.",call_electrician
+MSG035,C-102,[Greenwood Heights Society] Excessive drilling and renovation noise late at night near C-102.,notify_secretary
+MSG036,A-201,"[Greenwood Heights Society] Lift is stuck on the 4th floor near flat A-201, please help immediately.",call_electrician
+MSG037,A-601,[Greenwood Heights Society] Excessive drilling and renovation noise late at night near A-601.,notify_secretary
+MSG038,C-802,[Greenwood Heights Society] Excessive drilling and renovation noise late at night near C-802.,notify_secretary
+MSG039,D-404,[Greenwood Heights Society] Parking dispute in basement: a visitor vehicle is blocking flat D-404's car.,notify_secretary
+MSG040,A-204,[Greenwood Heights Society] Corridor lights and power backup are off outside flat A-204.,call_electrician

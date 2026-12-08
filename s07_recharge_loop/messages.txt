@@ -1,0 +1,6 @@
+Check the data and call usage for subscriber SUB005.
+Recommend a recharge plan for 18 GB data and 500 call minutes.
+What is the current usage of SUB012?
+Which plan is cheapest for 42 GB data and 1200 minutes of calls?
+Show me the usage details for subscriber SUB040.
+Suggest a mobile plan for 6 GB data and 150 call minutes.

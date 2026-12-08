@@ -1,0 +1,13 @@
+message,expected_intent
+Check loan application details for A0042.,loan_lookup
+What is the current status and city of applicant A0105?,loan_lookup
+Calculate monthly EMI for Rs 250000 at 14% annual interest for 36 months.,emi
+How much EMI would a 500000 rupee loan at 12.5% for 48 months cost?,emi
+What is the rain chance in Rajkot for the next 6 hours?,weather
+Is it safe to travel to Surat today without heavy rain?,weather
+Share 3 latest headlines about RBI repo rate.,news
+Get recent Indian news on NBFC lending regulations.,news
+"For A0042, calculate the EMI and check if Rajkot weather is safe to visit.",multi
+"Look up A0015, find its EMI, and fetch latest MSME loan news.",multi
+Good morning! How can you help me today?,chitchat
+"Thanks a lot for your help, have a great day!",chitchat

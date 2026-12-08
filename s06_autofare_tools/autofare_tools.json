@@ -1,0 +1,65 @@
+[
+  {
+    "name": "estimate_fare",
+    "description": "Calculate the total Ahmedabad auto-rickshaw fare in Indian Rupees (INR). Use this when the user asks how much a ride will cost given distance in kilometers (km), waiting time in minutes, and whether the trip is at night (true/false).",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "distance_km": {
+          "type": "number",
+          "description": "Total ride distance in kilometers (km)."
+        },
+        "waiting_minutes": {
+          "type": "number",
+          "description": "Total waiting time in minutes (use 0 if no waiting mentioned)."
+        },
+        "is_night": {
+          "type": "boolean",
+          "description": "True if the ride is at night (applies 25% night surcharge), else False."
+        }
+      },
+      "required": [
+        "distance_km",
+        "waiting_minutes",
+        "is_night"
+      ]
+    }
+  },
+  {
+    "name": "split_fare",
+    "description": "Divide a known total auto-rickshaw fare (in INR) equally among multiple passengers. Use this when the user already knows the total fare amount and wants to know each person's share.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "number",
+          "description": "Total fare amount in Indian Rupees (INR)."
+        },
+        "riders": {
+          "type": "integer",
+          "description": "Number of passengers sharing the auto-rickshaw."
+        }
+      },
+      "required": [
+        "total",
+        "riders"
+      ]
+    }
+  },
+  {
+    "name": "tip_suggestion",
+    "description": "Suggest a tip amount in Indian Rupees (INR) for the auto-rickshaw driver (5% of total fare, minimum Rs 5). Use this when the user asks how much tip to give based on a total fare amount.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "number",
+          "description": "Total ride fare in Indian Rupees (INR)."
+        }
+      },
+      "required": [
+        "total"
+      ]
+    }
+  }
+]

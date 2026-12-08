@@ -1,0 +1,5 @@
+numpy
+langchain
+langchain-core
+langchain-google-genai
+langgraph

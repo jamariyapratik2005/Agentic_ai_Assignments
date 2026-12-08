@@ -1,0 +1,4 @@
+numpy
+google-genai
+transformers
+torch
